@@ -34,7 +34,7 @@ I'm always excited to collaborate and create meaningful solutions! 🚀
 - **CV Screening System** - A MERN-stack application for automated candidate screening (solo, ongoing)
 - **E-commerce Frontend** - A responsive shopping UI built with React, TypeScript & Vite
 - **Smart Cloud Storage System with Real Time Access** - A C++ academic project applying core data structures & algorithms
-- **Disaster Management System (Database Project)** — A team project managing disaster response data with a relational MySQL database
+- **Disaster Management System (Database Project)** - A team project managing disaster response data with a relational MySQL database
 
 ---
 
