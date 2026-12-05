@@ -1,5 +1,5 @@
 <p align="center" class="banner">
-  <img src="assets/banner.gif" alt="A rainy nighttime software studio with machine learning visualizations on the monitors" width="100%">
+  <img src="banner.gif" alt="A rainy nighttime software studio with machine learning visualizations on the monitors" width="100%">
 </p>
 
 <h1 align="center">Hi, I’m Justin Harshan Jesurajah</h1>
@@ -16,7 +16,7 @@
         <li>I’m interested in game development and have a basic understanding of game design, particularly cooperative gameplay.</li>
       </ul>
     </td>
-    <td width="35%" valign="middle"><img src="assets/ml-studio.png" alt="An illustrated model network and data visualization" width="260"></td>
+    <td width="35%" valign="middle"><img src="ml-studio.png" alt="An illustrated model network and data visualization" width="260"></td>
   </tr>
 </table>
 
@@ -24,35 +24,35 @@
 <div align="center" class="tech">
   <div class="tech-row">
     <h3>Programming languages</h3>
-    <img src="assets/stack-languages.png" alt="Go, C++, Python, Java, JavaScript, and TypeScript">
+    <img src="stack-languages.png" alt="Go, C++, Python, Java, JavaScript, and TypeScript">
   </div>
   <div class="tech-row">
     <h3>Frontend</h3>
-    <img src="assets/stack-frontend.png" alt="HTML, CSS, React, Vue 3, Tailwind CSS, and Vite">
+    <img src="stack-frontend.png" alt="HTML, CSS, React, Vue 3, Tailwind CSS, and Vite">
   </div>
   <div class="tech-row">
     <h3>Backend</h3>
-    <img src="assets/stack-backend.png" alt="Node.js, Express, and Spring Boot">
+    <img src="stack-backend.png" alt="Node.js, Express, and Spring Boot">
   </div>
   <div class="tech-row">
     <h3>Databases</h3>
-    <img src="assets/stack-databases.png" alt="SQL, MySQL, PostgreSQL, and MongoDB">
+    <img src="stack-databases.png" alt="SQL, MySQL, PostgreSQL, and MongoDB">
   </div>
   <div class="tech-row">
     <h3>DevOps and tools</h3>
-    <img src="assets/stack-devops.png" alt="Docker, Docker Compose, Git, GitHub, and VS Code">
+    <img src="stack-devops.png" alt="Docker, Docker Compose, Git, GitHub, and VS Code">
   </div>
   <div class="tech-row">
     <h3>Game development</h3>
-    <img src="assets/stack-games.png" alt="Godot">
+    <img src="stack-games.png" alt="Godot">
   </div>
 </div>
 
 <h2 align="center">GitHub stats</h2>
 <p align="center" class="stats">
-  <img src="assets/public-repositories.png" alt="6 public repositories" width="240">
-  <img src="assets/original-project-repos.png" alt="4 original public project repositories" width="240">
-  <img src="assets/followers.png" alt="1 GitHub follower" width="240">
+  <img src="public-repositories.png" alt="6 public repositories" width="240">
+  <img src="original-project-repos.png" alt="4 original public project repositories" width="240">
+  <img src="followers.png" alt="1 GitHub follower" width="240">
 </p>
 <p align="center" class="stats-caption"><sub>Public profile snapshot · December 2026</sub></p>
 
