@@ -102,45 +102,37 @@
   <tbody>
     <tr>
       <td width="50%" valign="top" class="project project-current">
-          <h3>GROTrekz</h3>
-          <p>I’m building a trilingual, AI-assisted education and career guidance platform for students in Sri Lanka, particularly those deciding what to do after A/Ls. It helps students explore courses, degrees, vocational training, scholarships, internships, and entry-level jobs based on their qualifications, interests, budget, and preferred language.</p>
-          <p>GRO, the platform’s AI companion, is designed to explain requirements using reliable sources, help students check opportunities before paying or sharing documents, and suggest personalised pathways. A private workspace will help students save opportunities, track progress, and manage their questions.</p>
-          <p><code>Solo project</code> <code>Trilingual</code> <code>In development</code></p>
-      </td>
-      <td width="50%" valign="top" class="project project-current">
           <h3>GovAI</h3>
           <p>An independent university prototype that helps people find information about Sri Lankan government services in three languages. The web app connects a Go backend to an AI assistant that uses retrieval-augmented generation to answer questions and cite its sources.</p>
           <p><code>Team project</code> <code>Trilingual</code> <code>In development</code></p>
           <p><code>Go</code> <code>Gin</code> <code>React</code> <code>Keycloak</code> <code>PostgreSQL</code> <code>Python</code></p>
       </td>
-    </tr>
-    <tr>
       <td width="50%" valign="top" class="project">
           <h3><a href="https://github.com/CheraX-AI/Machine-Learning-Based-Fetal-Well-being-Classification-Using-Cardiotocography-Features">Fetal Well-being Classification</a></h3>
           <p>Completed this academic machine learning mini project with my team. We compared classifiers on cardiotocography features and kept recordings from each patient in the same data split.</p>
           <p><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>LightGBM</code></p>
       </td>
+    </tr>
+    <tr>
       <td width="50%" valign="top" class="project">
           <h3><a href="https://github.com/justinharshan7/TalentMatch">TalentMatch</a></h3>
           <p>A recruitment app that lets applicants submit CVs and helps HR teams review applications using keyword-based scoring.</p>
           <p>Planned AI features include helping applicants find relevant jobs and comparing CVs with the requirements in company job postings.</p>
           <p><code>React</code> <code>Express</code> <code>MongoDB</code></p>
       </td>
-    </tr>
-    <tr>
       <td width="50%" valign="top" class="project">
           <h3><a href="https://github.com/justinharshan7/VoteSpace">VoteSpace</a></h3>
           <p>A DevOps coursework project for sharing polls, collecting votes, and viewing results as votes come in.</p>
           <p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Docker Compose</code></p>
       </td>
+    </tr>
+    <tr>
       <td width="50%" valign="top" class="project">
           <h3><a href="https://github.com/justinharshan7/GUI_Project">Glitch</a></h3>
           <p>An e-commerce frontend with product search, category filters, sorting, and dark mode.</p>
           <p><code>Vue 3</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vite</code></p>
       </td>
-    </tr>
-    <tr>
-      <td colspan="2" valign="top" class="project">
+      <td width="50%" valign="top" class="project">
           <h3><a href="https://github.com/justinharshan7/convergence-maze">Convergence Maze</a></h3>
           <p>A two-player cooperative maze game I built with my coursework team. Players take separate routes, exchange clues, and solve puzzles together.</p>
           <p><code>Java</code> <code>Swing</code> <code>Maven</code> <code>TCP sockets</code></p>
